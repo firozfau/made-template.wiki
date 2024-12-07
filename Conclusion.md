@@ -1,2 +1,0 @@
-This study highlights the interplay between population growth and unemployment trends during the pandemic. States with low costs of living and business-friendly environments, like Texas and Georgia, emerged stronger, while high-cost states like California and New York faced prolonged challenges. The findings emphasize the need for adaptive policies to promote equitable growth and sustainable development.
-
