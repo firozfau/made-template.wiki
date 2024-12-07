@@ -1,0 +1,3 @@
+1. Excludes U.S. territories.
+2. Data granularity is annual; lacks monthly/quarterly trends.
+3. Factors like GDP, migration, and industry-specific impacts not included.
