@@ -1,0 +1,6 @@
+Tools: Python, Pandas, SQLite, Matplotlib.
+Steps:
+Data preprocessing and validation.
+Storing cleaned data in SQLite for efficient management.
+Creating visualizations to highlight trends and disparities.
+Focus: Top 10 U.S. states by population and their unemployment recovery patterns.
